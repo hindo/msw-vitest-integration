@@ -10,4 +10,4 @@ export type Location = {
   created: string;
 };
 
-export type Locations = WithInfo<Location>;
+export type Locations = WithInfo<Location[]>;

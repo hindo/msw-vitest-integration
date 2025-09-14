@@ -1,13 +1,13 @@
 import { useEffect, useLayoutEffect, useRef, type FC } from "react";
 import type { Item } from "../models/Item";
 
-type DialoPropType = {
+type DialogPropType = {
   open: boolean;
   onClose: () => void;
   item?: Item;
 };
 
-export const Dialog: FC<DialoPropType> = ({ item, open, onClose }) => {
+export const Dialog: FC<DialogPropType> = ({ item, open, onClose }) => {
   const dialogRef = useRef<HTMLDialogElement>(null);
 
   useLayoutEffect(() => {

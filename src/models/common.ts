@@ -7,5 +7,5 @@ export type Info = {
 
 export type WithInfo<T> = {
   info: Info;
-  results: T[];
+  results: T;
 };

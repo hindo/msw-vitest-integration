@@ -8,4 +8,4 @@ export type ListInfo = {
   prev: string | null;
 };
 
-export type List = WithInfo<Item>;
+export type List = WithInfo<Item[]>;
